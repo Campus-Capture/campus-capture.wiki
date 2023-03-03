@@ -1,0 +1,24 @@
+# Summary for sprint 2
+
+## ???
+
+
+## ???
+
+## ???
+
+
+## ???
+
+
+
+## Elija (Scrum Master)
+
+
+
+## ???
+
+
+
+
+## Overall team
