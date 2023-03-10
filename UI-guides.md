@@ -17,7 +17,7 @@ Step by step procedure:
 
 8. In the `res.navigation/mobile_navigation.xml` file, add a `fragment` clause like the others already present in the file.
 
-9. In the `MainActivity`, you'll have to add the behavior to the activity to allow it to switch to your fragment. To do this, first add a new entry in the switch in the `openFragment` method; you can copy-paste one of the other switch cases, change the enum condition to the one you added in the `Fragments` enum, and finally change the class created to your own. Then, in the `onNavigationItemSelected` method, create a new case with the ID you defined in the previous step (if you had `nav_settings`, add `R.id.nav_settings` here), and open the right fragment.
+9. In the `MainActivity`, you'll have to add the behavior to the activity to allow it to switch to your fragment. To do this, first add a new entry in the switch in the `openFragment` method; you can copy-paste one of the other switch cases, change the enum condition to the one you added in the `Fragments` enum, and finally change the class created to your own. Then, in the `onNavigationItemSelected` method, create a new case with the ID you defined in the previous step (if you had `nav_settings`, add `R.id.nav_settings` here), and open the right fragment. Do NOT forget to add a break statement in the switch cases you add to prevent unexpected behavior!
 
 10. In the `com.github.Jenjamin3000.bootcamp.NavigationDrawerActivity` class, find where the app bar configuration is built and add the ID of your nav fragment to its arguments (something like `R.id.nav_settings`)
 
