@@ -7,7 +7,7 @@ Step by step procedure:
 
 3. Add a label for your fragment in the `com.github.Jenjamin3000.bootcamp.Fragments` enum, this will allow the main activity to identify it when switching fragments.
 
-4. Add the icon you want to be shown next to your fragment in the navigation drawer; either add your own in `res.drawable` or choose one of the pre-existing ones under New > Vector asset; try to follow the naming conventions of the other icons, like `gallery_icon.xml` or `settings_logo.xml`.
+4. Add the icon you want to be shown next to your fragment in the navigation drawer; either add your own in `res.drawable` or choose one of the pre-existing ones under New > Vector asset; try to follow the naming conventions of the other icons, like `gallery_icon.xml` or `settings_logo.xml`. In the icon selection screen, you can choose between different graphics like "Filled" or preferrably "outlined".
 
 5. In the `com.github.Jenjamin3000.bootcamp.ui` package, create a new subdirectory with the name of your fragment.
 
