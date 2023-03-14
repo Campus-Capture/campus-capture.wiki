@@ -11,7 +11,7 @@ Step by step procedure:
 
 5. In the `com.github.Jenjamin3000.bootcamp.ui` package, create a new subdirectory with the name of your fragment.
 
-6. Right click on the new subdirectory and choose New > Fragment > Fragment (with ViewModel). This is the fragment which will be displayed in the navigation bar. To not cause any naming confusions with the original fragment, prefix the fragments with 'Nav': for a 'Settings' fragment, the fragment would be called `SettingsFragment` and the ViewModel fragments would be called `NavSettingsFragment` and `NavSettingsViewModel` both contained in the `com.github.Jenjamin3000.bootcamp.ui.settings`.
+6. Since an Android update destroyed the pre-fab way of making fragments with a ViewModel, copy over the two files from one of the other packages, like `NavTestFragment` and `NavTestViewModel` from the `com.github.Jenjamin3000.bootcamp.ui.test` package, and refactor them to a name more fitting to your application (for a `SettingsFragment` for example, refactor them to `NavSettingsFragment` and `NavSettingsViewModel`). Leave the code in these classes as-is.
 
 7. In the `res.menu` directory, open the `activity_navigation_drawer_drawer.xml` file, and add a new `<item>` field; you can copy one of the other ones. Create a new ID for the `id` field, like `nav_settings` for example. Under `icon`, choose the icon you added previously to the `drawable` directory. Finally, add a title: it is recommended to add a field in the `res.values/strings.xml` file and then reference it here. This is the text will be shown on the right of the icon in the navigation drawer. The same has been done with the other items so you can inspire yourself there.
 
