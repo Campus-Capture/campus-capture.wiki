@@ -10,7 +10,7 @@ I implemented the authentication activity which seems to work. I did not encount
 ## David
 
 I've underestimated the time it would take me to make the login up and working (I had to re-do it as an activity and not a fragment) so 
-I have to postpone the spectator mode for the next sprint. 
+I have to postpone the spectator mode and the profile creation screen (partially implemented) for the next sprint. 
 In hindsight I should have share more with the team on how to handle the log-in before working on it.
 
 ## Raphaël
