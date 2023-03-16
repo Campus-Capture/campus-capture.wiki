@@ -22,7 +22,7 @@ In hindsight I should have share more with the team on how to handle the log-in 
 
 I implemented all of my tasks fairly quickly and without many issues, which were UI-related. This gave me time to write a Wiki page to make life easier for my colleagues, as well as making a rough plan on how to link UI elements with their corresponding back-end. I did encounter some issues with different library versions which required an update to the UI workflow, and I had some issues concerning my GitHub logins.
 
-Some of the tasks took longer than anticipated, but not by much; I'll try to keep my workload roughly the same during the next sprint, to keep some spare time to improve the quality of our tests and documentation, both of which I've neglected this sprint.
+Some of the tasks took longer than anticipated, but not by much; I'll try to keep my workload roughly the same during the next sprint, to keep some spare time to improve the quality of our tests and documentation, both of which I've neglected this sprint in favor of a presentable prototype.
 
 ## Overall team
 
