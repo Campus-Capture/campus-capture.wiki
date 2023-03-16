@@ -14,7 +14,7 @@ I have to postpone the spectator mode and the profile creation screen (partially
 In hindsight I should have share more with the team on how to handle the log-in before working on it.
 
 ## Raphaël
-
+I implemented fetching the rules from firebase. I am absolutely lost about the software architecture of an android app and where do we decide that in this type of development process. It really feels like copy pasting stuff together without a plan and having an exponentially growing tech dept to fix laterTM.
 
 
 ## Elija (Scrum Master)
