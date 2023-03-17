@@ -26,3 +26,4 @@ Some of the tasks took longer than anticipated, but not by much; I'll try to kee
 
 ## Overall team
 
+In general we all underestimated the time it took to complete our task since it it was the beginning of the project and we need to do a lot of researches first. The dynamic of the team works well as their was a lot of communication and the (stand up) meeting were very productive.
