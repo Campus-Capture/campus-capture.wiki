@@ -15,7 +15,8 @@ In hindsight I should have share more with the team on how to handle the log-in 
 
 ## Raphaël
 
-I implemented fetching the rules from firebase. Idid not implement the cloud functions because we need to upgrade the firebase subscription and we need to discuss first. I am absolutely lost about the software architecture of an android app and where do we decide that in this type of development process. It really feels like copy pasting stuff together without a plan and having an exponentially growing tech dept to fix laterTM.
+I implemented fetching the rules from firebase. I did not implement the cloud functions because we need to upgrade the firebase subscription and we need to discuss first. I am absolutely lost about the software architecture of an android app and where do we decide that in this type of development process. It really feels like copy pasting stuff together without a plan and having an exponentially growing tech dept to fix laterTM.
+Edit : after spending lot of time reading stuff on the internet I am a bit less lost.
 
 ## Elija (Scrum Master)
 
