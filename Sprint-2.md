@@ -14,7 +14,7 @@ I have to postpone the spectator mode and the profile creation screen (partially
 In hindsight I should have share more with the team on how to handle the log-in before working on it.
 
 ## Raphaël
-I implemented fetching the rules from firebase. I am absolutely lost about the software architecture of an android app and where do we decide that in this type of development process. It really feels like copy pasting stuff together without a plan and having an exponentially growing tech dept to fix laterTM.
+I implemented fetching the rules from firebase. Idid not implement the cloud functions because we need to upgrade the firebase subscription and we need to discuss first. I am absolutely lost about the software architecture of an android app and where do we decide that in this type of development process. It really feels like copy pasting stuff together without a plan and having an exponentially growing tech dept to fix laterTM.
 
 
 ## Elija (Scrum Master)
@@ -25,4 +25,3 @@ I implemented all of my tasks fairly quickly and without many issues, which were
 Some of the tasks took longer than anticipated, but not by much; I'll try to keep my workload roughly the same during the next sprint, to keep some spare time to improve the quality of our tests and documentation, both of which I've neglected this sprint in favor of a presentable prototype.
 
 ## Overall team
-
