@@ -1,1 +1,1 @@
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embedded/171e2247-2793-4412-a71d-edc7d01bd5b2" id="yUqG.1F6m~KQ"></iframe></div>
+The app architecture has been modeled using LucidChart and can be found here: https://lucid.app/documents/embedded/171e2247-2793-4412-a71d-edc7d01bd5b2
