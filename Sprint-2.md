@@ -1,8 +1,7 @@
 # Summary for sprint 2
 
 ## Antoine
-
-
+Tried to implement a way to store polygons inside a Databse locally. But I caught on a nasty cold and was stuck in bed. So not much in this sprint for now.
 ## Benjamin
 
 I implemented the authentication activity which seems to work. I did not encounter a lot of problems, while this sprint took me a reasonable amount of time.
