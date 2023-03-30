@@ -23,7 +23,7 @@ In conclusion, I did a lot of things but I have the impression that it did not c
 
 This sprint, I got absolutely destroyed by my external workload. What didn't help is that I totally underestimated the scope of my task, which required me to lay most of the groundwork for future implementations, and as such, a lot of time was sunk into careful consideration of circumstances and planning. The hours spent were worth it however, as I was able to implement one of the core features of the app, find solutions to a lot of the questions raised during the architectural planning, and raise the quality of our code by a large margin.
 
-As for teamwork, I gladly accepted Benjamin's help for my remaining task, which would have been impossible for me to achieve on my own due to my time constraints. I believe the good communication in our group largely contributed to the results I achieved this sprint, especially for the planning phase.
+As for teamwork, I gladly accepted Benjamin's help for my remaining task, which would have been impossible for me to achieve on my own due to my time constraints. I believe the good communication in our group largely contributed to the results I achieved this sprint, especially for the planning phase, and now that most of the unknowns have been defined, things should go more smoothly during the next sprint for me.
 
 ## Overall team
 
