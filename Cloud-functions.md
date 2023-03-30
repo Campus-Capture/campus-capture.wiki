@@ -6,7 +6,7 @@ So far what I have understood
 - you need to specify the region for scheduled functions else it's not happy and will refuse to work 
 `functions.region('europe-west1').pubsub.schedule(...`
 - to deploy the functions use `firebase deploy --only functions`
-- if it absolutely wants to run a "linter" and "build" script before deployement you can put
+- if it absolutely wants to run a "lint" and "build" script before deployement you can put
 ```   
 "scripts": {
     "lint": "",
