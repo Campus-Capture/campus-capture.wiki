@@ -19,6 +19,8 @@ In conclusion, I did a lot of things but I have the impression that it did not c
 
 ## David (Scrum Master)
 
+Sadly, this sprint didn't go as smoothly as I had hoped. The time too build and run tests took way more time then I anticipated and all of this to make tests that are mostly not very reliable. I legitimately didn't took the proper time to do my tasks, even though in the end I still have done everything I was asked to do.
+Being a scrum master was not so hard as we all had quite orthogonal tasks to do and could easily work in parallel. This lead to some "isolation" of knowledge that I tried as best as I could to mitigate by letting everyone explain in depth what and how they were approaching their tasks.
 
 ## Raphaël
 
@@ -30,4 +32,5 @@ This sprint, I got absolutely destroyed by my external workload. What didn't hel
 As for teamwork, I gladly accepted Benjamin's help for my remaining task, which would have been impossible for me to achieve on my own due to my time constraints. I believe the good communication in our group largely contributed to the results I achieved this sprint, especially for the planning phase, and now that most of the unknowns have been defined, things should go more smoothly during the next sprint for me.
 
 ## Overall team
+As a team, we can say that this sprint is overall satisfying as everyone was able to complete their tasks and that the end result feels more and more like a playable app. The team spirit may have drop a bit as we encountered some bothersome external problems that we had to deal with but none that we couldn't manage.
 
