@@ -32,5 +32,5 @@ This sprint, I got absolutely destroyed by my external workload. What didn't hel
 As for teamwork, I gladly accepted Benjamin's help for my remaining task, which would have been impossible for me to achieve on my own due to my time constraints. I believe the good communication in our group largely contributed to the results I achieved this sprint, especially for the planning phase, and now that most of the unknowns have been defined, things should go more smoothly during the next sprint for me.
 
 ## Overall team
-As a team, we can say that this sprint is overall satisfying as everyone was able to complete their tasks and that the end result feels more and more like a playable app. The team spirit may have drop a bit as we encountered some bothersome external problems that we had to deal with but none that we couldn't manage.
+As a team, we can say that this sprint is overall satisfying as everyone was able to complete their tasks and that the end result feels more and more like a playable app. The team spirit is still very high about this project even if we encountered some bothersome external problems that we had to deal with but none that we couldn't manage.
 
