@@ -12,6 +12,7 @@ This sprint started very well! I had although some issues with the wiki of fireb
 
 
 ## Raphaël (Scrum Master)
+In this sprint I wrote a cloud function to count the votes and update ownership and scores in the DB every hour. I also changed the backend interface, integrated it with the existing UI using it, wrote it's implementation with tests for it and updated its placeholder implementation used by UI test. The cloud function was (for once) surprisingly easy to write but the work on the backend interface took me a really long time to complete.
 
 
 ## Elija
