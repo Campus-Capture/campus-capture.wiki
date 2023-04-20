@@ -21,4 +21,4 @@ This sprint went pretty smoothly for me since I overestimated the time it took m
 
 
 ## Overall team
-The team has found a good cruising speed and a lot of progress was made this sprint. The app is nearly functional and there was a big leap in test coverage.
+The team has found a good cruising speed and a lot of progress was made this sprint (even if Room and Cirrus where not super collaborative). The app is nearly functional and there was a big leap forward in test coverage.
