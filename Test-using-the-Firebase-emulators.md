@@ -8,7 +8,7 @@ Once the emulators are launched, you can open a browser and go to this URL:
 
 You should see now an interface with all the emulators available.
 
-## For the AuthenticationActivity tests
+## For the AuthenticationActivity tests and Jacoco!
 
 Go to the authentication tab and add the following user:
  - Name : Andy Murray
