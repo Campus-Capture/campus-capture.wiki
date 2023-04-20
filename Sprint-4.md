@@ -5,6 +5,8 @@
 
 ## Benjamin
 
+This sprint started very well! I had although some issues with the wiki of firebase which was I think not well written. After that, I had some big BIG problems with cirrus. I felt really lost on that and I did not find a lot of things on internet. Fortunately, I figured out how to fix that. The team spirit was still as good as always and that is really encouraging.
+
 
 ## David
 
