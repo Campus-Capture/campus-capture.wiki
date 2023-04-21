@@ -1,7 +1,7 @@
 
-First, you can launch the emulators in the command line in the root folder of the repository with:
+First, you can launch the emulators with the correct setup in the command line in the root folder of the repository with:
 ```
-firebase emulators:start
+firebase emulators:start --import=emulator
 ```
 Once the emulators are launched, you can open a browser and go to this URL:
 **http://127.0.0.1:4000/**
@@ -10,16 +10,9 @@ You should see now an interface with all the emulators available.
 
 ## For the AuthenticationActivity tests and Jacoco!
 
-Go to the authentication tab and add the following user:
- - Name : Andy Murray
- - Email : andy.murray@epfl.ch
- - Password : ScotlandBelongsToItself
+Go on the AuthenticationActivityTest class and launch the tests. Normally all should be ok. Do the same with jacoco.
 
-Note: Do not touch the other fields
-
-Now go on the AuthenticationActivityTest class and launch the tests. Normally all should be ok.
-
-Warning: Run the tests on the **phone emulator**,  not on your real device. Otherwise, the app would not find the Firebase emulator and you would lost several hours trying to find out why the duck this shippy emulator is not working and trust me, it is a little bit upsetting.
+Warning: Run the tests on the **phone emulator**,  not on your real device! Otherwise, the app would not find the Firebase emulator and you would lost several hours trying to find out why the duck this shippy emulator is not working and trust me, it is a little bit upsetting.
 
 Note: If you want to rerun tests, remove Rafael Nadal from the authentication emulator.
 
@@ -35,6 +28,6 @@ public static void setup() {
 }
 ```
 
-Follow the preceding instruction to add Andy Murray and remove Rafael Nadal if necessary.
+Follow the preceding instruction to remove Rafael Nadal if necessary.
 
 You can put 'context.getFirebaseAuth().signOut();' at some places to ensure the user is logged out.
