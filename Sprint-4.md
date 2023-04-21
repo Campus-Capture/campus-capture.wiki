@@ -1,6 +1,7 @@
 # Summary for sprint 4
 
 ## Antoine
+I've spent an awful lot of time triying to debug the local Room database, far more that I would be unshamed of. But the good news is that the coverage has improved and that the app no longer crashes when rotating the phone, or switching screens with a foldable 😎, it could even run on a TV, if we wanted to.
 
 
 ## Benjamin
