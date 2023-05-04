@@ -11,6 +11,7 @@ We could remodel and rethink the login process with David and this is now better
 
 ## David
 
+I did better this sprint then the last one. The tasks I've had became harder to deal with then expected as we completely rethought the design. The team work with Benjamin was great and very motivating, I still have to learn to allocate more time for testing the features I add, as I scarcely had some this sprint to fully test the profile screen.
 
 ## Raphaël 
 
