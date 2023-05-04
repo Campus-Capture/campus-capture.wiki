@@ -8,8 +8,6 @@
 This sprint was straightforward. It took my some time but happily, I did not encountered a lot of difficulties. I did well to begin early because I was really overwhelmed during the second week.
 We could remodel and rethink the login process with David and this is now better.
 
-We communicated a lot in the team, which allowed us to find problems that were lowering the code coverage and this is a good thing.
-
 
 ## David
 
@@ -25,3 +23,4 @@ Nonetheless, I was able to implement my features, not to the extent of quality I
 
 ## Overall team
 
+We communicated a lot in the team, which allowed us to find problems that were lowering the code coverage and this is a good thing. The reviews are always constructive and are often really helpful. The job was overall really well done.
