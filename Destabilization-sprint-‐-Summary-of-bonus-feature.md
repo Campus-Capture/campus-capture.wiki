@@ -32,9 +32,12 @@ Next cycle, the _GM_ team has this time 2 zones with scores [30, 40], held with 
 
 After that, player _6_ contributes 15 coins to `power-up 1`. The count was previously 50. So it gets to 62, wraps back to 12, and the power-up is activated.
 
+## Thoughts
+As we can see, this encourages teamplay and rewards smaller teams over bigger ones. But it might be unbalanced in certain situations.
+
 # Power-up ideas
 * A power-up that double payouts for this cycle
 * One that double the holding power for this cycle (like if you hold 26% -> 26*2 = 52 you get the zone while technically being in minority)
-* A power-up that spoof the number of people on the map of your team for this cycle. When you activate it, _ghost_ members of your team would appear everywhere but especially on zones that you already hold (but not count towards holding power), but could destabilize your ennemies, making them less likely to travel the campus to get to your zone
+* A power-up that spoof the number of people on the map of your team for this cycle. When you activate it, _ghost_ members of your team would appear everywhere but especially on zones that you already hold (but not count towards holding power), but could destabilize your enemies, making them less likely to travel the campus to get to your zone
 * A power-up that gives your team an additional payout for a fixed duration. It could cost 50, but gives you 15 more currency during 5 cycles, making a net gain of 25 currency
 * A power-up that lets you being in two zones at once. When it is activated, the players of the team are in both the zone they're physically in and the last one (not sure how to balance it)
