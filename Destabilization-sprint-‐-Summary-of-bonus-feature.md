@@ -7,9 +7,10 @@ The issue is how to make them balanced and to enforce team play.
 Each power-up has a _communal fund_ for each team and a fixed price. Each player can contribute to it, and when the pot exceeds the price, the power-up is bought and activated for the next wave.
 Each player also has his own wallet that they can use whenever they want. After a certain amount of time (like once per day, or once per wave). Each player receive a "payout" depending on the number of zones currently held by their team.
 
-This payout could be calculated by the sum of points of each zone held, averaged by the number of players in the team.
+This payout could be calculated by the sum of points of each zone held, averaged by the number of active players in the team.
 
 ## Questions
+- How long should the payout cycle be?
 - Does the player need to contribute to gains currency? Like are funds distributed only to players holding on a zone?
 Maybe, players in a zone but not having it could gain the fraction of their holding power. I try this in the example
 - Is there a minimum payout? Player always receive XX currency each cycle?
