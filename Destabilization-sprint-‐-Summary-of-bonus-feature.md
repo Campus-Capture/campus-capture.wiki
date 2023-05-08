@@ -14,6 +14,7 @@ This payout could be calculated by the sum of points of each zone held, averaged
 Maybe, players in a zone but not having it could gain the fraction of their holding power. I try this in the example
 - Is there a minimum payout? Player always receive XX currency each cycle?
 - Do the common funds reset each day? (IMO no, but it's debatable)
+- Is there a max amount in one's wallet ? Like 50. So just not enough to be able to buy a power-up by oneself
 
 ## Example
 Suppose a power-up, `power-up 1` has a price of *60*.
