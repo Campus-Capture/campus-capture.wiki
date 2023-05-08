@@ -1,7 +1,8 @@
 # Summary for sprint 5
 
 ## Antoine
-
+(forgot to write this)
+The map finally has labels on zones and I fixed some issues with the app. Like how to reset the orientation.
 
 ## Benjamin (Scrum Master)
 
