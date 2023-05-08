@@ -33,7 +33,7 @@ Next cycle, the _GM_ team has this time 2 zones with scores [30, 40], held with 
 After that, player _6_ contributes 15 coins to `power-up 1`. The count was previously 50. So it gets to 62, wraps back to 12, and the power-up is activated.
 
 ## Thoughts
-As we can see, this encourages teamplay and rewards smaller teams over bigger ones. But it might be unbalanced in certain situations.
+As we can see, this encourages teamplay and rewards smaller teams over bigger ones. But it might be unbalanced in certain situations. We could think of a way to reward more teams holding zones with few players?
 
 # Power-up ideas
 * A power-up that double payouts for this cycle
