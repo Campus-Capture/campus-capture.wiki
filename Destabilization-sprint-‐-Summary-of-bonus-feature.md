@@ -3,7 +3,7 @@ As discussed on Friday,
 The idea is to implement bonuses to the game.
 The issue is how to make them balanced and to enforce team play.
 
-# Principle
+# Principles
 Each power-up has a _communal fund_ and a fixed price. Each player can contribute to it, and when the pot exceeds the price, the power-up is bought and activated for the next wave.
 Each player also has his own wallet that they can use whenever they want. After a certain amount of time (like once per day, or once per wave). Each player receive a "payout" depending on the number of zones currently held by their team.
 
