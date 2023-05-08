@@ -20,7 +20,7 @@ Maybe, players in a zone but not having it could gain the fraction of their hold
 Suppose a power-up, `power-up 1` has a price of *60*.
 Team _GM_ currently holds 3 zones with points [10, 50, 40] with 10 players active. The sum of the zones is 10 + 50 + 40 = 100. That means that for this cycle of payout, each player will receive 100/10 = 10 currency (that we could round up if necessary). Also, team _GM_ is minority (40% of power on the zone) in another zone of score 30. So 30*40% = 12 We then divide by 10 -> 12/10 = 1.2 -> rounded to 2.
 
-#### Total for each player in the cycle : 10 + 2 = 12
+**Total for each player in the cycle : 10 + 2 = 12**
 
 Now, players _1_, _5_, _9_ and _10_ each contribute their 12 currency to the common fund for `power-up 1`, and player _6_ gives 5 currency).
 After this, the fund of team _GM_ contains **50** currency. (4 * 12 + 5)
@@ -28,7 +28,7 @@ After this, the fund of team _GM_ contains **50** currency. (4 * 12 + 5)
 The power-up is not yet activated.
 
 Next cycle, the _GM_ team has this time 2 zones with scores [30, 40], held with 12 players active (boooh bad play). And has a minority in two zone (15% and 37%) of scores [25, 70]. 
-#### So each player will get (30 + 40 + 25\*15% + 70\*37%) / 12 = 8.3 rounded to 9 coins
+**So each player will get (30 + 40 + 25\*15% + 70\*37%) / 12 = 8.3 rounded to 9 coins**
 
 After that, player _6_ contributes 15 coins to `power-up 1`. The count was previously 50. So it gets to 62, wraps back to 12, and the power-up is activated.
 
