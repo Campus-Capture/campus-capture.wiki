@@ -4,7 +4,7 @@ The idea is to implement bonuses to the game.
 The issue is how to make them balanced and to enforce team play.
 
 # Principles
-Each power-up has a _communal fund_ and a fixed price. Each player can contribute to it, and when the pot exceeds the price, the power-up is bought and activated for the next wave.
+Each power-up has a _communal fund_ for each team and a fixed price. Each player can contribute to it, and when the pot exceeds the price, the power-up is bought and activated for the next wave.
 Each player also has his own wallet that they can use whenever they want. After a certain amount of time (like once per day, or once per wave). Each player receive a "payout" depending on the number of zones currently held by their team.
 
 This payout could be calculated by the sum of points of each zone held, averaged by the number of players in the team.
@@ -41,3 +41,4 @@ As we can see, this encourages teamplay and rewards smaller teams over bigger on
 * A power-up that spoof the number of people on the map of your team for this cycle. When you activate it, _ghost_ members of your team would appear everywhere but especially on zones that you already hold (but not count towards holding power), but could destabilize your enemies, making them less likely to travel the campus to get to your zone
 * A power-up that gives your team an additional payout for a fixed duration. It could cost 50, but gives you 15 more currency during 5 cycles, making a net gain of 25 currency
 * A power-up that lets you being in two zones at once. When it is activated, the players of the team are in both the zone they're physically in and the last one (not sure how to balance it)
+* A power-up that slashes in half the activation cost for each power-up, once _per_ power-up
