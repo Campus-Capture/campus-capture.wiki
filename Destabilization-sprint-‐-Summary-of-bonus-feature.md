@@ -29,7 +29,7 @@ The power-up is not yet activated.
 Next cycle, the _GM_ team has this time 2 zones with scores [30, 40], held with 12 players active (boooh bad play). And has a minority in two zone (15% and 37%) of scores [25, 70]. 
 #### So each player will get (30 + 40 + 25\*15% + 70\*37%) / 12 = 8.3 rounded to 9 coins
 
-After that, player _11_ contributes 15 coins to `power-up 1`. The count was previously 50. So it gets to 62, wraps back to 12, and the power-up is activated.
+After that, player _6_ contributes 15 coins to `power-up 1`. The count was previously 50. So it gets to 62, wraps back to 12, and the power-up is activated.
 
 # Power-up ideas
 * A power-up that double payouts for this cycle
