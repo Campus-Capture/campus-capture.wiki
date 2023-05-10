@@ -1,3 +1,18 @@
+# Simpler proposal for a first step (10.05.2023)
+So in order to simplify the first implementation of power-ups. We settled on this implementation:
+The idea of a common pot (_cagnotte_) is kept (see below).
+At first there is only one power-up, the one that doubles the attack power (ie. the votes) of a team for the next attack cycle.
+Players receive funds once a day, at noon.
+Each player has a wallet.
+
+Each day at noon, the server computes the payout for each team. The payout is the sum of points of each zone a team currently occupies, and is then divided by the number of players (active _and_ passive) in the team. This number is rounded and then added to the wallet of each player.
+
+I propose that zones have a score ranging from 1 to 10 points, the bigger/more frequented the zone, the larger points there is.
+So, *CM* could have a score of 10, *Rolex Patio* 7, *MX* 3, and so on...
+
+The power-up could have an activation cost of 50 (to be adjusted after testing)
+
+# Complex proposal (5.05.2023)
 As discussed on Friday,
 
 The idea is to implement bonuses to the game.
