@@ -15,7 +15,7 @@ We could remodel and rethink the login process with David and this is now better
 I did better this sprint then the last one. The tasks I've had became harder to deal with then expected as we completely rethought the design. The team work with Benjamin was great and very motivating, I still have to learn to allocate more time for testing the features I add, as I scarcely had some this sprint to fully test the profile screen.
 
 ## Raphaël 
-
+I managed to finish to setup the backend which is now functional. I didn't encounter any significant problems with my tasks though my time estimations where a bit off (my tasks took more time than expected).
 
 ## Elija
 
