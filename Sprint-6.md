@@ -13,7 +13,7 @@ But now, after converting my rage into (let's say polite) words, it passed and a
 
 ## Raphaël 
 
-I was able to complete the backend interface with functions (and tests for them) for retrieving the number of players attacking a zone. I also added and modified clouds functions to distribute money to player and use power up when counting votes. My times estimates where more or less ok. Except for a task I added afterward to improve backend interface test coverage that I didn't manage to finish.  Cirrus did act a bit strange sometimes but didn't caused me too much problems.
+I was able to complete the backend interface with functions (and tests for them) for retrieving the number of players attacking a zone. I also added and modified clouds functions to distribute money to player and use power up when counting votes. My times estimates where more or less ok. Cirrus did act a bit strange sometimes but didn't caused me too much problems.
 
 
 ## Elija
