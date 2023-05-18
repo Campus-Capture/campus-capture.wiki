@@ -4,6 +4,9 @@
 
 ## Benjamin 
 
+The sprint was OK, I had a lot of deadlines, but I managed to do my job on SDP. The creation of the fragment, fetching of the power ups and money sometimes gave me a hard time but it is now quite satisfying watching this working. However, Cirrus really gave me a headache. All tests were passing locally, but it sometime failed some tests for a very strange reason, after that, it cannot launch the phone emulator, then it waited for the AVD for literally one hour (and then crashed)... My god I wished to smash that thing.
+But now, after converting my rage into (let's say polite) words, it passed and all is OK.
+
 ## David
 
 
