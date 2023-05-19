@@ -10,6 +10,7 @@ But now, after converting my rage into (let's say polite) words, it passed and a
 
 ## David
 
+This sprint was a bit condense at its end since I had a lot in parallel courses, but overall i could achieve what most of what I wanted to do, i.e. the app looks nice now. I had a good team experience with Benjamin has we spend time together figuring out how to implement the ui of the power-ups. I had some blockage on the way android handle customization but over all i could find solutions quite easily to all my problems.
 
 
 ## Raphaël 
