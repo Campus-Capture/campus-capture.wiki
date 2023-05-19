@@ -1,6 +1,7 @@
 # Summary for sprint 6
 
 ## Antoine (Scrum Master)
+Difficult sprint. Everyone was running around trying to council courses, other projects, and SDP. I've spent too much time (more than a day) on trying to test PermissionUtils, to no avail. It is definitely impossible. But the good thing is that we have a nearly functioning product, that just need a bit of esthetic polishing, but functionality is there!
 
 ## Benjamin 
 
