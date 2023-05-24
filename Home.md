@@ -5,4 +5,4 @@ As a measure of keeping track of the downfall of our mental sanity due to this p
  - HOW is this depreciated!: 3
  - Times I searched on Google how to ignore code climate's code duplicate flags: 5
  - It's building time 💤💤: 9
- - Cirrus CI is the dodgiest piece of ship I have ever seen jesus h christ: 1
+ - Cirrus CI is the dodgiest piece of ship I have ever seen jesus h christ: 3
