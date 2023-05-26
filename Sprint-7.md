@@ -1,5 +1,6 @@
 # Antoine
 Another difficult sprint. The CI was giving us lot of trouble. I've spent my time testing and fixing bugs, ensuring that the app will not randomly crash.
+EDIT 26.05 late evening: It was finally resolved by upgrading the Cirrus Plan and using the full 8CPU/32GB. Took a long time to figure that out...
 
 # Elija
 
